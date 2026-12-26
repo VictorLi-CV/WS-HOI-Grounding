@@ -1,9 +1,9 @@
-# ACRG-C2PG
+# Weakly Supervised Human-Object Interaction Detection via Action-Conditioned Regional Grounding and Compositional Candidate-Pair Grounding
 
-ACRG-C2PG is a framework for weakly supervised human–object interaction (HOI) detection. It learns from image-level HOI labels alone.
+## Overview
 
-ACRG identifies local image regions that provide evidence for a specific action. C²PG uses action–object combinations to distinguish between candidate human–object pairs.
+Our framework learns to detect human–object interactions using only image-level HOI labels. Action-conditioned regional grounding identifies image regions that provide evidence for a given action. Compositional candidate-pair grounding uses action–object combinations to distinguish which person and object are involved in the interaction.
 
-## Code release
+## Code availability
 
-We will release the source code in this repository once the paper is accepted.
+The source code and implementation details will be made publicly available in this repository.
